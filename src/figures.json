@@ -1,0 +1,170 @@
+{
+  "1": {
+    "caption": "Arrangement for Painting Tubes. Soviet patent SU1397085A1, 1988.",
+    "src": "assets/figures/Fig-1.png",
+    "width": 1068,
+    "height": 1182
+  },
+  "2": {
+    "caption": "Pipe coating device, Russian patent RU2727131C1 [2]",
+    "src": "assets/figures/Fig-2.png",
+    "width": 812,
+    "height": 974
+  },
+  "3": {
+    "caption": "ExPiRo Pipe Climbing Robot.",
+    "src": "assets/figures/Fig-3.png",
+    "width": 930,
+    "height": 838
+  },
+  "4": {
+    "caption": "Senior Design I Project Schedule",
+    "src": "assets/figures/Fig-4.png",
+    "width": 2048,
+    "height": 555
+  },
+  "5": {
+    "caption": "Wire Winding Design Sketch",
+    "src": "assets/figures/Fig-5.png",
+    "width": 1574,
+    "height": 1272
+  },
+  "6": {
+    "caption": "Gear Box Design Sketch",
+    "src": "assets/figures/Fig-6.png",
+    "width": 1606,
+    "height": 1488
+  },
+  "7": {
+    "caption": "Drive Roller Design Sketch",
+    "src": "assets/figures/Fig-7.png",
+    "width": 1678,
+    "height": 1480
+  },
+  "8": {
+    "caption": "Pipe painter assembly on the 1 in test pipe.",
+    "src": "assets/figures/Fig-8.png",
+    "width": 733,
+    "height": 492
+  },
+  "9": {
+    "caption": "Von Mises stress in the aluminum painting clamp under the assumed sponge pressure and self-weight.",
+    "src": "assets/figures/Fig-9.png",
+    "width": 867,
+    "height": 661
+  },
+  "10": {
+    "caption": "First vibration mode of the clamp with its attachment faces fixed (14,432 Hz).",
+    "src": "assets/figures/Fig-10.png",
+    "width": 867,
+    "height": 661
+  },
+  "11": {
+    "caption": "Von Mises stress in the rubber roller under the applied contact force and torque.",
+    "src": "assets/figures/Fig-11.png",
+    "width": 925,
+    "height": 661
+  },
+  "12": {
+    "caption": "First vibration mode of the roller with its shaft bore restrained (23.6 Hz).",
+    "src": "assets/figures/Fig-12.png",
+    "width": 925,
+    "height": 661
+  },
+  "13": {
+    "caption": "Downward displacement of the loaded assembly over five seconds.",
+    "src": "assets/figures/Fig-13.png",
+    "width": 975,
+    "height": 379
+  },
+  "14": {
+    "caption": "Axial velocity of the loaded assembly during prescribed downward travel.",
+    "src": "assets/figures/Fig-14.png",
+    "width": 975,
+    "height": 379
+  },
+  "15": {
+    "caption": "Linear motor force required to maintain prescribed motion with the equipment load applied.",
+    "src": "assets/figures/Fig-15.png",
+    "width": 975,
+    "height": 295
+  },
+  "16": {
+    "caption": "Pressure distribution in the paint passages and nozzle outlets.",
+    "src": "assets/figures/Fig-16.png",
+    "width": 767,
+    "height": 697
+  },
+  "17": {
+    "caption": "Paint velocity through the internal delivery passages",
+    "src": "assets/figures/Fig-17.png",
+    "width": 767,
+    "height": 697
+  },
+  "18": {
+    "caption": "Simulated paint flow paths through the hollow rods, rings, and nozzles.",
+    "src": "assets/figures/Fig-18.png",
+    "width": 1077,
+    "height": 697
+  },
+  "A1": {
+    "caption": "Supporting platform, 6061-T6 aluminum.",
+    "src": "assets/drawings/A1.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A2": {
+    "caption": "Hollow aluminum connecting rod showing the internal paint passage.",
+    "src": "assets/drawings/A2.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A3": {
+    "caption": "Painting clamp half. Section D–D shows the internal paint passages.",
+    "src": "assets/drawings/A3.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A4": {
+    "caption": "Polyurethane foam sponge showing the paint distribution openings.",
+    "src": "assets/drawings/A4.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A5": {
+    "caption": "AISI 1020 cold-rolled steel rod.",
+    "src": "assets/drawings/A5.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A6": {
+    "caption": "Brass nozzle. Section A–A shows the tapered paint passage.",
+    "src": "assets/drawings/A6.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A7": {
+    "caption": "ABS roller base and mounting holes.",
+    "src": "assets/drawings/A7.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A8": {
+    "caption": "ABS rod base with rectangular through-opening.",
+    "src": "assets/drawings/A8.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A9": {
+    "caption": "Roller fork with mounting hole and square shaft (Roller_Rotate).",
+    "src": "assets/drawings/A9.png",
+    "width": 1221,
+    "height": 674
+  },
+  "A10": {
+    "caption": "Drive roller showing the shaft bore and bore depth (Roller_Spin).",
+    "src": "assets/drawings/A10.png",
+    "width": 1221,
+    "height": 674
+  }
+}

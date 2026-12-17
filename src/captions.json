@@ -1,0 +1,21 @@
+{
+  "2": "Weighted Comparison of Pipe Painter Concepts",
+  "4": "Materials Selected for Device",
+  "5": "Proposed commercial components and specifications",
+  "6": "Design specs",
+  "10": "CAD assembly mass properties and center-of-mass coordinates",
+  "11": "Materials, restraints, and loads used in the static studies",
+  "17": "Roller drive requirements for upward travel on a wet pipe with a full tank",
+  "18": "Bond area and estimated axial load capacity of the rod connections",
+  "19": "Effect of tank fill level on mass, balance, and maximum twisting moment .",
+  "20": "Required paint flow and percentage of rated pump capacity",
+  "21": "Estimated painting time and distance per one-quart fill",
+  "22": "Estimated electrical demand and battery runtime.",
+  "23": "Clamp stress and factor of safety under the assumed sponge pressure",
+  "24": "First natural frequency of the clamp and roller rotation frequency",
+  "25": "Stress and deformation in the rubber roller model",
+  "26": "First natural frequency of the roller and its operating frequency",
+  "28": "Axial displacement and speed with and without added equipment weight",
+  "29": "Simulated pressures and velocities in the paint passages and nozzle outlets",
+  "30": "Prescribed inlet flow and combined outlet flow for the 4 in pipe case"
+}

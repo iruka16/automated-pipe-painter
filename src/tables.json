@@ -1,0 +1,749 @@
+{
+  "1": [
+    [
+      "Area of focus",
+      "Conditions/Design target"
+    ],
+    [
+      "Pipe geometry",
+      "Straight, unobstructed pipe with a constant outside diameter. Intended range: 1–4 in. Current model: 1 in."
+    ],
+    [
+      "Orientation",
+      "Horizontal"
+    ],
+    [
+      "Travel speed",
+      "Target axial speed of 1.25 in/s during painting."
+    ],
+    [
+      "Installation",
+      "The device must attach to and detach from an existing pipe without removing the pipe."
+    ],
+    [
+      "Battery runtime",
+      "At least 120 minutes of battery operation per charge. Paint refills are separate."
+    ]
+  ],
+  "2": [
+    [
+      "Design Attribute",
+      "Weight Factor",
+      "Wire Winding Machine",
+      "Wire Winding Machine",
+      "Gear Box",
+      "Gear Box",
+      "Drive Roller",
+      "Drive Roller"
+    ],
+    [
+      "Design Attribute",
+      "Weight Factor",
+      "Rating",
+      "Score",
+      "Rating",
+      "Score",
+      "Rating",
+      "Score"
+    ],
+    [
+      "Speed of Operation",
+      "3",
+      "3",
+      "9",
+      "4",
+      "12",
+      "4",
+      "12"
+    ],
+    [
+      "Accuracy Achieved",
+      "4",
+      "4",
+      "16",
+      "4",
+      "16",
+      "4",
+      "16"
+    ],
+    [
+      "Reliability",
+      "5",
+      "3",
+      "15",
+      "4",
+      "20",
+      "4",
+      "20"
+    ],
+    [
+      "Durability",
+      "3",
+      "3",
+      "9",
+      "4",
+      "12",
+      "4",
+      "12"
+    ],
+    [
+      "Environmental Robustness",
+      "3",
+      "3",
+      "9",
+      "3",
+      "9",
+      "3",
+      "9"
+    ],
+    [
+      "Size and Weight",
+      "2",
+      "2",
+      "4",
+      "3",
+      "6",
+      "4",
+      "8"
+    ],
+    [
+      "Prime Power Needed",
+      "2",
+      "3",
+      "6",
+      "3",
+      "6",
+      "3",
+      "6"
+    ],
+    [
+      "Installation Complexity",
+      "3",
+      "2",
+      "6",
+      "3",
+      "9",
+      "4",
+      "12"
+    ],
+    [
+      "Operation and Safety",
+      "4",
+      "5",
+      "20",
+      "4",
+      "16",
+      "5",
+      "20"
+    ],
+    [
+      "Maintenance and Service",
+      "2",
+      "5",
+      "10",
+      "5",
+      "10",
+      "4",
+      "8"
+    ],
+    [
+      "Environmental Impact",
+      "2",
+      "3",
+      "6",
+      "3",
+      "6",
+      "3",
+      "6"
+    ],
+    [
+      "Testability",
+      "1",
+      "4",
+      "4",
+      "5",
+      "5",
+      "5",
+      "5"
+    ],
+    [
+      "Life Cycle Costs",
+      "5",
+      "4",
+      "20",
+      "3",
+      "15",
+      "4",
+      "20"
+    ],
+    [
+      "Appearance",
+      "3",
+      "4",
+      "12",
+      "3",
+      "9",
+      "5",
+      "15"
+    ],
+    [
+      "Manufacturability",
+      "3",
+      "3",
+      "9",
+      "4",
+      "12",
+      "4",
+      "12"
+    ],
+    [
+      "Total Score",
+      "",
+      "",
+      "155",
+      "",
+      "163",
+      "",
+      "181"
+    ]
+  ],
+  "4": [
+    [
+      "Component",
+      "Material",
+      "Reason for Selection"
+    ],
+    [
+      "Metal clamps",
+      "6061-T6 aluminum",
+      "Strength and low weight"
+    ],
+    [
+      "Supporting platforms",
+      "6061-T6 aluminum",
+      "Lightweight structural support"
+    ],
+    [
+      "Hollow connecting rods",
+      "6061-T6 aluminum",
+      "Structural support and paint delivery"
+    ],
+    [
+      "Roller sleeves",
+      "Polyurethane",
+      "Traction and wear resistance"
+    ],
+    [
+      "Painting sponges",
+      "Flexible polyurethane foam",
+      "Paint absorption and surface conformity"
+    ],
+    [
+      "Paint tank body",
+      "High-density polyethylene (HDPE)",
+      "Low weight and corrosion resistance"
+    ],
+    [
+      "Connecting rod adhesive",
+      "Structural epoxy",
+      "Bonding and sealing"
+    ]
+  ],
+  "5": [
+    [
+      "Component",
+      "Selected Product",
+      "Key Specifications"
+    ],
+    [
+      "Drive motors",
+      "Pololu #2828",
+      "12 V DC, 150:1 gear ratio, integrated encoder"
+    ],
+    [
+      "Paint",
+      "Valspar DTM acrylic semi-gloss",
+      "10.20 lb/gal, 8 mil wet film thickness"
+    ],
+    [
+      "Paint tank",
+      "Flambeau 070313AE",
+      "1 US quart"
+    ],
+    [
+      "Peristaltic pump",
+      "Kamoer KPHM200-12B",
+      "12 V DC, 30–200 mL/min"
+    ],
+    [
+      "Battery",
+      "Bioenno BLF-1220A",
+      "12 V, 20 Ah, LiFePO₄"
+    ],
+    [
+      "Structural Epoxy Paste",
+      "3M Scotch-Weld DP420 Black",
+      "Two-part epoxy, representative shear strength of 2,500 psi"
+    ],
+    [
+      "Control components",
+      "To be determined",
+      "Motor control, sensor feedback, and automatic stopping"
+    ]
+  ],
+  "6": [
+    [
+      "Parameter",
+      "Value"
+    ],
+    [
+      "Pipe diameter range",
+      "1–4 in"
+    ],
+    [
+      "Test pipe length",
+      "24 in"
+    ],
+    [
+      "Wet film thickness",
+      "0.008 in"
+    ],
+    [
+      "Number of driven rollers",
+      "4"
+    ],
+    [
+      "Roller radius",
+      "0.50 in"
+    ],
+    [
+      "Target axial travel speed",
+      "1.25 in/s"
+    ],
+    [
+      "Paint tank capacity",
+      "1 quart"
+    ],
+    [
+      "Operating voltage",
+      "12 V DC"
+    ],
+    [
+      "Target battery runtime",
+      "120 min"
+    ],
+    [
+      "Torque safety factor",
+      "2.3"
+    ]
+  ],
+  "10": [
+    [
+      "Property",
+      "Value"
+    ],
+    [
+      "Assembly mass",
+      "5.03 lbm"
+    ],
+    [
+      "Assembly volume",
+      "58.91 in3"
+    ],
+    [
+      "Assembly surface area",
+      "630.48 in2"
+    ],
+    [
+      "Center of mass (X)",
+      "25.65 in"
+    ],
+    [
+      "Center of mass (Y)",
+      "41.05 in"
+    ],
+    [
+      "Center of mass (Z)",
+      "50.26 in"
+    ]
+  ],
+  "11": [
+    [
+      "Component",
+      "Modeled material",
+      "Restraint",
+      "Applied load"
+    ],
+    [
+      "Painting clamp",
+      "6061-T6 aluminum",
+      "Mating and attachment faces fixed",
+      "0.50 psi assumed sponge contact pressure, gravity included"
+    ],
+    [
+      "Drive roller",
+      "Rubber",
+      "Cylindrical restraint at the shaft bore",
+      "1.50 lbf and 0.50 lbf·in per selected entity, gravity included"
+    ]
+  ],
+  "17": [
+    [
+      "Parameter",
+      "Result"
+    ],
+    [
+      "Target axial travel speed",
+      "1.25 in/s"
+    ],
+    [
+      "Required roller rotational speed",
+      "23.87 RPM"
+    ],
+    [
+      "Minimum normal force per roller (full tank, wet pipe)",
+      "11.197 lbf"
+    ],
+    [
+      "Design normal force per roller",
+      "22.394 lbf"
+    ],
+    [
+      "Total rolling resistance",
+      "1.792 lbf"
+    ],
+    [
+      "Total required driving force",
+      "16.572 lbf"
+    ],
+    [
+      "Design torque per motor",
+      "4.764 lbf·in"
+    ],
+    [
+      "Mechanical power per motor",
+      "1.346 W"
+    ],
+    [
+      "Total mechanical power",
+      "5.383 W"
+    ]
+  ],
+  "18": [
+    [
+      "Parameter",
+      "Rod-to-Clamp",
+      "Rod-to-Platform"
+    ],
+    [
+      "Bonding surface area",
+      "0.1225 in²",
+      "0.0982 in²"
+    ],
+    [
+      "Estimated axial load capacity",
+      "306.25 lbf",
+      "245.50 lbf"
+    ],
+    [
+      "Radial clearance",
+      "0.0025 in",
+      "0.0025 in"
+    ]
+  ],
+  "19": [
+    [
+      "Parameter",
+      "Full Paint Tank",
+      "Empty Paint Tank"
+    ],
+    [
+      "Operating mass",
+      "14.780 lbm",
+      "12.230 lbm"
+    ],
+    [
+      "Estimated radial center-of-mass offset",
+      "0.483 in",
+      "1.943 in"
+    ],
+    [
+      "Maximum gravitational moment",
+      "7.139 lbf·in",
+      "23.763 lbf·in"
+    ],
+    [
+      "Reaction force per supporting station",
+      "7.390 lbf",
+      "6.115 lbf"
+    ],
+    [
+      "Equivalent tilting couple force",
+      "2.856 lbf",
+      "9.505 lbf"
+    ]
+  ],
+  "20": [
+    [
+      "Pipe Diameter",
+      "Required Flow Rate",
+      "Pump Capacity Utilization"
+    ],
+    [
+      "1 in",
+      "30.89 mL/min",
+      "15.45%"
+    ],
+    [
+      "2 in",
+      "61.78 mL/min",
+      "30.89%"
+    ],
+    [
+      "3 in",
+      "92.67 mL/min",
+      "46.34%"
+    ],
+    [
+      "4 in",
+      "123.56 mL/min",
+      "61.78%"
+    ]
+  ],
+  "21": [
+    [
+      "Pipe Diameter",
+      "Theoretical Tank Duration",
+      "Theoretical Painting Distance"
+    ],
+    [
+      "1 in",
+      "30.64 min",
+      "191.48 ft"
+    ],
+    [
+      "2 in",
+      "15.32 min",
+      "95.74 ft"
+    ],
+    [
+      "3 in",
+      "10.21 min",
+      "63.83 ft"
+    ],
+    [
+      "4 in",
+      "7.66 min",
+      "47.87 ft"
+    ]
+  ],
+  "22": [
+    [
+      "Parameter",
+      "Result"
+    ],
+    [
+      "Operating voltage",
+      "12 V DC"
+    ],
+    [
+      "Estimated total current",
+      "6.70 A"
+    ],
+    [
+      "Estimated total electrical power",
+      "80.40 W"
+    ],
+    [
+      "Minimum required battery capacity",
+      "16.75 Ah"
+    ],
+    [
+      "Selected battery capacity",
+      "20 Ah"
+    ],
+    [
+      "Target operating time",
+      "120 min"
+    ],
+    [
+      "Estimated battery runtime",
+      "143.28 min"
+    ],
+    [
+      "Estimated margin above the 120 min target.",
+      "23.28 min"
+    ]
+  ],
+  "23": [
+    [
+      "Parameter",
+      "Result"
+    ],
+    [
+      "Maximum von Mises stress",
+      "4.554 psi"
+    ],
+    [
+      "Material yield strength",
+      "39,890 psi"
+    ],
+    [
+      "Minimum factor of safety",
+      "8,758"
+    ]
+  ],
+  "24": [
+    [
+      "Parameter",
+      "Result"
+    ],
+    [
+      "First natural frequency",
+      "14,432 Hz"
+    ],
+    [
+      "Nominal roller operating frequency",
+      "0.398 Hz"
+    ],
+    [
+      "Number of natural modes evaluated",
+      "5"
+    ]
+  ],
+  "25": [
+    [
+      "Parameter",
+      "Result"
+    ],
+    [
+      "Maximum von Mises stress",
+      "10.40 psi"
+    ],
+    [
+      "Maximum displacement",
+      "0.02614 in"
+    ],
+    [
+      "Maximum equivalent strain",
+      "0.01017"
+    ],
+    [
+      "Material yield strength",
+      "1,340 psi"
+    ],
+    [
+      "Minimum factor of safety",
+      "128.8"
+    ]
+  ],
+  "26": [
+    [
+      "Parameter",
+      "Result"
+    ],
+    [
+      "First natural frequency",
+      "23.592 Hz"
+    ],
+    [
+      "Nominal roller operating frequency",
+      "0.398 Hz"
+    ],
+    [
+      "Number of natural modes evaluated",
+      "5"
+    ]
+  ],
+  "28": [
+    [
+      "Parameter",
+      "Unloaded Platforms",
+      "Loaded Platforms"
+    ],
+    [
+      "Additional equipment load",
+      "0 lbf",
+      "9.018 lbf"
+    ],
+    [
+      "Simulation duration",
+      "5 s",
+      "5 s"
+    ],
+    [
+      "Axial displacement magnitude",
+      "≈ 5 in",
+      "≈ 5 in"
+    ],
+    [
+      "Axial velocity magnitude",
+      "≈ 1 in/s",
+      "≈ 1 in/s"
+    ]
+  ],
+  "29": [
+    [
+      "Parameter",
+      "Result"
+    ],
+    [
+      "Minimum pressure",
+      "12.72258 psi"
+    ],
+    [
+      "Maximum pressure",
+      "14.03114 psi"
+    ],
+    [
+      "Average nozzle outlet pressure",
+      "12.88269 psi"
+    ],
+    [
+      "Maximum nozzle outlet pressure",
+      "13.04277 psi"
+    ],
+    [
+      "Minimum nozzle outlet velocity",
+      "0.18 in/s"
+    ],
+    [
+      "Maximum nozzle outlet velocity",
+      "6.72 in/s"
+    ],
+    [
+      "Average nozzle outlet velocity",
+      "3.92 in/s"
+    ],
+    [
+      "Bulk average outlet velocity",
+      "4.43 in/s"
+    ]
+  ],
+  "30": [
+    [
+      "Parameter",
+      "Result"
+    ],
+    [
+      "Required inlet flow rate",
+      "123.56 mL/min"
+    ],
+    [
+      "Estimated combined outlet flow rate",
+      "122.46 mL/min"
+    ],
+    [
+      "Flow rate difference",
+      "1.10 mL/min"
+    ],
+    [
+      "Flow rate recovery",
+      "99.1%"
+    ],
+    [
+      "Percentage difference",
+      "0.9%"
+    ]
+  ]
+}

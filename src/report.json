@@ -1,0 +1,74 @@
+{
+  "problem": "Conventional pipe painting methods rely heavily on manual application, making it difficult to maintain consistent coating thickness around installed pipes. The main challenge is to develop a machine capable of maintaining sufficient grip, controlled axial movement, and uniform paint application without unwanted rotation or removal of the pipe.",
+  "objectives": [
+    "Develop an adjustable gripping mechanism that accommodates different pipe diameters.",
+    "Achieve controlled axial movement while minimizing slipping and circumferential rotation.",
+    "Maintain consistent paint distribution around the entire pipe circumference.",
+    "Develop a modular assembly that allows for easy installation, removal, and maintenance.",
+    "Evaluate the structural and operational feasibility of the design through engineering calculations and computer simulations."
+  ],
+  "background": "Three existing designs were reviewed to guide the development of the automated pipe painter. Soviet Patent SU1397085A1 (1988) utilizes a ring-shaped applicator containing a sponge to coat the exterior of pipes. Russian Patent RU2727131C1 (2020) further develops this concept by allowing both axial and rotational movement during paint application. These designs influenced the development of the circular painting assembly. Jayasundara et al. (2020) developed ExPiRo, an external pipe-crawling robot that utilizes motor-driven rollers for axial movement. Its roller arrangement provided a reference for the development of the movement and gripping mechanism.",
+  "references": [
+    "[1] Arrangement for Painting Tubes. Soviet patent SU1397085A1, 1988. Patent record.",
+    "[2] Device for Coating Pipes and Rods. Russian patent RU2727131C1, 2020. Patent record.",
+    "[3] I. M. D. C. Jayasundara et al., “Design and Development of a Novel External Pipe Crawling Robot ExPiRo,” 5th International Conference on Robotics and Automation Engineering, 2020, pp. 121–125. doi:10.1109/ICRAE50850.2020.9310831."
+  ],
+  "rejected": [
+    "The Wire Winding machine wasn’t designed to be attached to a pipe from its side.",
+    "If either chain is a bit further along than the other, the paint ring would be pulled at an angle."
+  ],
+  "selected": "We selected the four-roller design because it can mount directly on an installed pipe without a separate pulling unit.",
+  "assembly": "We modeled the pipe painter around a stationary test pipe with a 1 in outside diameter and a length of 24 in. Figure 8 shows how the four driven rollers contact the pipe and how the hollow rods connect the support platforms to the painting clamps.",
+  "mass": "The mechanical assembly had a modeled mass of 5.03 lbm, including the placeholder motors. This value excludes the test pipe, paint tank, pump, battery, and control hardware. The weight distribution calculation accounts separately for the selected motors and onboard equipment.",
+  "integration": "The current SOLIDWORKS assembly represents the mechanical design of the automated pipe painter. The paint tank, pump, battery, and control hardware have not yet been incorporated into the CAD assembly.",
+  "manufacturing": "Further design refinement, electrical integration, manufacturing, and physical testing are planned for Senior Design II.",
+  "assumptions": "The calculations assume uniform coating thickness, equal driving force distribution among the four rollers, negligible sponge friction, and no roller slippage under ideal operating conditions. Both horizontal and vertical pipe orientations were considered.",
+  "grip": "Each motor needs about 2.07 lbf·in of torque for steady upward travel under the assumed load. At the design clamping force of 22.4 lbf per roller, the estimated wet grip limit is 3.92 lbf·in per roller. The rollers therefore have enough grip for the calculated operating load, but they would slip before reaching the full 4.76 lbf·in motor sizing target under those assumptions.",
+  "torqueLimit": "This leaves a margin under the assumed conditions, but the calculation excludes sponge drag.",
+  "bonded": "We would test the platform joint first in pullout because the adhesive strength used in the calculation came from a different joint geometry.",
+  "paint": "At the same travel speed and coating thickness, the 4 in pipe requires four times as much paint per minute as the 1 in pipe. Its calculated demand of 123.56 mL/min is about 62% of the pump’s rated maximum, but one quart would last only 7.7 minutes, or about 48 ft of travel. On the larger pipe, refill frequency is therefore a more immediate concern than the pump’s nominal flow capacity.",
+  "paintLimits": "These calculations assume ideal paint delivery without leakage, sponge retention, or other paint losses. Actual pump performance depends on paint viscosity and flow resistance.",
+  "battery": "At the assumed draw of 6.70 A, the selected battery provides about 143 minutes of operation. With 80% of its 20 Ah capacity available, the battery can support an average draw of up to 8.0 A for two hours. We can check that limit on the prototype by measuring battery current while the rollers and pump run together.",
+  "balance": "The balance calculation changed which condition we would test first. The full tank makes the machine heavier, but the empty tank moves its center of mass farther from the pipe axis. On a horizontal pipe, the maximum estimated twisting moment rises from 7.14 lbf·in with a full tank to 23.8 lbf·in with an empty tank. Before fixing the battery and tank positions, we would compare both layouts at full and empty tank levels and measure how far the machine rotates during travel.",
+  "clamp": "Under the assumed 0.50 psi sponge pressure and self-weight, the maximum clamp stress was 4.55 psi. The model returned a factor of safety of 8,758 for this load case. Before using that result to justify a thinner clamp, we would check the actual sponge pressure and whether the attachment faces are as rigid as the model assumes.",
+  "roller": "Under the applied loads, the rubber roller model reached a maximum stress of 10.4 psi and a maximum displacement of 0.026 in. These results describe the rubber model. To evaluate the proposed polyurethane sleeve, we would use its material properties and check that the total applied contact force matches the 22.4 lbf design load per roller.",
+  "motion": "With and without the additional 9.018 lbf of equipment weight, the assembly traveled approximately 5 in downward in 5 s. The displacement and speed were similar because the linear motor prescribed the motion in both runs. Figure 15 shows the force the linear motor supplied to maintain that motion. Whether the four rollers alone can reach the 1.25 in/s design target remains unverified.",
+  "flowSetup": "We used SOLIDWORKS Flow Simulation to evaluate paint flow through the automated pipe painter's internal passages. The objective was to examine paint distribution through the hollow connecting rods, painting rings, and nozzle outlets.",
+  "flow": "The model reported outlet velocities ranging from 0.18 to 6.72 in/s. These values describe local paint speed. To determine whether one nozzle supplied more paint than another, we would need the flow rate through each nozzle.",
+  "tests": "For Senior Design II, our first test would be a pull test on the 1 in pipe. We would measure the force needed to pull the wet sponge along the pipe, then compare it with the force the driven rollers can produce before slipping. For the painting test, we would collect paint from each nozzle over the same time interval and measure wet-film thickness at the top, sides, and underside of the pipe. Together, those tests would show whether the machine can maintain grip while applying the specified 0.008 in coating.",
+  "team": [
+    "Iruka Onwubiko",
+    "Anri Vazura",
+    "Zahirul Haq",
+    "Enrique Soler",
+    "Jonathan Meneses"
+  ],
+  "faculty": "Ali M. Sadegh",
+  "equations": [
+    [
+      "M = W×e",
+      "M = 14.780(0.483) ≈ 7.139 lbf·in",
+      "M = 12.230(1.943) ≈ 23.763 lbf·in"
+    ],
+    [
+      "V = π*D*L*t",
+      "V = π(1)(24)(0.008)",
+      "V = 0.6032 in3",
+      "V = 9.88 mL"
+    ],
+    [
+      "Q = π*D*t*v",
+      "Q = π(4)(0.008)(1.25)",
+      "Q = 0.12566 in3/s",
+      "Q = 0.12566(16.387)(60)",
+      "Q = 123.56 mL/min"
+    ],
+    [
+      "T = L/v = 24/1.25",
+      "T = 19.20 s"
+    ]
+  ],
+  "comparison": "The design has three layers to it, the top/forward paint ring, the drive rollers, and the bottom/back paint ring.",
+  "tank": "The full tank gives the machine its greatest weight, but the empty tank gives it the greatest tendency to twist. As the paint is used, the estimated center of mass moves farther from the pipe axis, increasing the maximum gravitational moment from 7.14 to 23.8 lbf·in.",
+  "overview": "A clamping mechanism maintains contact between the rollers and the pipe surface, while a circular painting assembly distributes paint around the circumference of the pipe."
+}
